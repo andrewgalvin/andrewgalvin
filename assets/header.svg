@@ -4,11 +4,6 @@
       <stop offset="0" stop-color="#3fb950" stop-opacity="0.28"/>
       <stop offset="1" stop-color="#3fb950" stop-opacity="0"/>
     </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#0d1117" stop-opacity="1"/>
-      <stop offset="0.55" stop-color="#0d1117" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#0d1117" stop-opacity="0"/>
-    </linearGradient>
     <clipPath id="card"><rect width="840" height="230" rx="16"/></clipPath>
   </defs>
   <style>
@@ -18,12 +13,12 @@
     .tag { fill: #3fb950; }
     .dim { fill: #6e7681; }
     .grid { stroke: #21262d; stroke-width: 1; }
-    .line { fill: none; stroke: #3fb950; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1100; stroke-dashoffset: 1100; animation: draw 7s cubic-bezier(.4,0,.2,1) infinite; }
+    .line { fill: none; stroke: #3fb950; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 700; stroke-dashoffset: 700; animation: draw 7s cubic-bezier(.4,0,.2,1) infinite; }
     .areafill { fill: url(#area); opacity: 0; animation: rise 7s ease-out infinite; }
     .pulse { animation: pulse 1.6s ease-in-out infinite; }
     .ring { fill: none; stroke: #3fb950; stroke-width: 1.5; transform-origin: 58px 44px; animation: ring 1.6s ease-out infinite; }
     .tip { opacity: 0; animation: tip 7s ease-out infinite; }
-    @keyframes draw { 0% { stroke-dashoffset: 1100; } 55%, 100% { stroke-dashoffset: 0; } }
+    @keyframes draw { 0% { stroke-dashoffset: 700; } 55%, 100% { stroke-dashoffset: 0; } }
     @keyframes rise { 0%, 35% { opacity: 0; } 65%, 100% { opacity: 1; } }
     @keyframes tip { 0%, 52% { opacity: 0; } 58%, 100% { opacity: 1; } }
     @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
@@ -36,13 +31,12 @@
       <line x1="0" y1="58" x2="840" y2="58"/><line x1="0" y1="115" x2="840" y2="115"/><line x1="0" y1="172" x2="840" y2="172"/>
       <line x1="140" y1="0" x2="140" y2="230"/><line x1="280" y1="0" x2="280" y2="230"/><line x1="420" y1="0" x2="420" y2="230"/><line x1="560" y1="0" x2="560" y2="230"/><line x1="700" y1="0" x2="700" y2="230"/>
     </g>
-    <path class="areafill" d="M300 196 L340 188 L380 193 L420 170 L460 178 L500 150 L540 160 L580 128 L620 139 L660 104 L700 116 L740 78 L780 90 L812 56 L812 230 L300 230 Z"/>
-    <path class="line" d="M300 196 L340 188 L380 193 L420 170 L460 178 L500 150 L540 160 L580 128 L620 139 L660 104 L700 116 L740 78 L780 90 L812 56"/>
+    <path class="areafill" d="M470 186 L505 176 L540 182 L580 150 L620 160 L660 124 L700 136 L740 92 L780 104 L812 56 L812 230 L470 230 Z"/>
+    <path class="line" d="M470 186 L505 176 L540 182 L580 150 L620 160 L660 124 L700 136 L740 92 L780 104 L812 56"/>
     <g class="tip">
       <circle cx="812" cy="56" r="9" fill="#3fb950" opacity="0.2"/>
       <circle cx="812" cy="56" r="4.5" fill="#3fb950"/>
     </g>
-    <rect width="620" height="230" fill="url(#fade)"/>
     <circle class="ring" cx="58" cy="44" r="5"/>
     <circle class="pulse tag" cx="58" cy="44" r="5"/>
     <text class="mono tag" x="74" y="48">MONITORING MARKETS IN REAL TIME</text>

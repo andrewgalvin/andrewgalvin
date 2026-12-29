@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 262" width="412" height="262" role="img" aria-label="Position, long: Center Stage. Senior Software Engineer. I architect the Go services behind inventory for a high-volume ticket-resale operation, design the monitors that turn noisy marketplace data into buying signal, and build LLM-powered internal tooling.">
+  <style>
+    .lab { font: 600 11.5px ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace; letter-spacing: 1.5px; fill: #3fb950; }
+    .ttl { font: 700 22px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .txt { font: 400 14px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9198a1; }
+    .ln { fill: none; stroke: #3fb950; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 460; stroke-dashoffset: 460; animation: draw 6s ease-in-out infinite; }
+    .tip { animation: tip 6s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 460; } 55%, 100% { stroke-dashoffset: 0; } }
+    @keyframes tip { 0%, 50% { opacity: 0; } 58%, 100% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .ln { animation: none; stroke-dashoffset: 0; } .tip { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="411" height="261" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text class="lab" x="20" y="36">POSITION · LONG</text>
+  <text class="ttl" x="20" y="70">Center Stage</text>
+  <text class="txt" x="20" y="100">Senior Software Engineer. I architect the Go</text>
+  <text class="txt" x="20" y="122">services behind inventory for a high-volume</text>
+  <text class="txt" x="20" y="144">ticket-resale operation, design the monitors that</text>
+  <text class="txt" x="20" y="166">turn noisy marketplace data into buying signal,</text>
+  <text class="txt" x="20" y="188">and build LLM-powered internal tooling.</text>
+  <path class="ln" d="M20 244 L60 238 L98 242 L140 228 L180 233 L224 219 L262 224 L306 210 L346 215 L390 202"/>
+  <circle class="tip" cx="390" cy="202" r="4" fill="#3fb950"/>
+</svg>
